@@ -1,0 +1,2926 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>QUIEKATE | Preloved Fashion Tops</title>
+
+<style>
+
+/* =========================
+   GENERAL
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+:root{
+    --brown:#5a3927;
+    --dark:#3d291e;
+    --medium:#936848;
+    --light:#ead9c8;
+    --cream:#fffaf5;
+    --beige:#f5e9dc;
+    --soft:#efe0d0;
+    --text:#49372b;
+}
+
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    background:#fbf7f2;
+    color:var(--text);
+}
+
+button,
+input,
+textarea,
+select{
+    font-family:inherit;
+}
+
+button{
+    cursor:pointer;
+}
+
+/* =========================
+   TOP BAR
+========================= */
+
+.topbar{
+    background:var(--brown);
+    color:white;
+    text-align:center;
+    padding:9px;
+    font-size:12px;
+    font-weight:bold;
+    letter-spacing:1.5px;
+}
+
+/* =========================
+   HEADER
+========================= */
+
+header{
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:rgba(255,250,245,.97);
+    box-shadow:0 3px 18px rgba(70,45,30,.10);
+}
+
+.nav-container{
+    max-width:1450px;
+    margin:auto;
+    min-height:90px;
+    padding:12px 4%;
+    display:flex;
+    align-items:center;
+    gap:25px;
+}
+
+.logo{
+    font-family:Georgia,serif;
+    color:var(--brown);
+    font-size:40px;
+    font-weight:bold;
+    line-height:.9;
+    white-space:nowrap;
+}
+
+.logo small{
+    display:block;
+    text-align:center;
+    font-family:Arial,sans-serif;
+    font-size:8px;
+    letter-spacing:3px;
+    margin-top:8px;
+}
+
+nav{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:22px;
+    flex:1;
+    flex-wrap:wrap;
+}
+
+nav a{
+    text-decoration:none;
+    color:var(--brown);
+    font-size:13px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:var(--medium);
+}
+
+.header-buttons{
+    display:flex;
+    gap:7px;
+}
+
+.header-btn{
+    border:1px solid #d5c0ad;
+    background:white;
+    color:var(--brown);
+    padding:9px 12px;
+    border-radius:22px;
+    font-weight:bold;
+}
+
+.header-btn:hover{
+    background:var(--light);
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+    min-height:570px;
+
+    background:
+    linear-gradient(
+        90deg,
+        rgba(244,231,216,.98) 0%,
+        rgba(244,231,216,.93) 34%,
+        rgba(244,231,216,.35) 65%,
+        rgba(244,231,216,.05) 100%
+    ),
+    url("https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?auto=format&fit=crop&w=1800&q=90");
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    align-items:center;
+    padding:70px 7%;
+}
+
+.hero-content{
+    max-width:540px;
+}
+
+.hero-small{
+    color:var(--medium);
+    font-weight:bold;
+    font-size:12px;
+    letter-spacing:3px;
+}
+
+.hero h1{
+    font-family:Georgia,serif;
+    color:var(--brown);
+    font-size:60px;
+    line-height:1.02;
+    margin:14px 0;
+}
+
+.hero h1 span{
+    font-family:cursive;
+    font-size:48px;
+    font-weight:normal;
+}
+
+.hero p{
+    max-width:480px;
+    font-size:17px;
+    line-height:1.8;
+    margin-bottom:25px;
+}
+
+.main-btn{
+    border:none;
+    background:var(--medium);
+    color:white;
+    padding:14px 24px;
+    border-radius:8px;
+    font-weight:bold;
+}
+
+.main-btn:hover{
+    background:var(--brown);
+}
+
+/* =========================
+   SECTIONS
+========================= */
+
+section{
+    max-width:1500px;
+    margin:auto;
+    padding:70px 5%;
+}
+
+.section-title{
+    text-align:center;
+    color:var(--brown);
+    font-family:Georgia,serif;
+    font-size:38px;
+    margin-bottom:8px;
+}
+
+.section-subtitle{
+    text-align:center;
+    color:#78695e;
+    margin-bottom:35px;
+}
+
+/* =========================
+   PRODUCT DETAILS ON HOME
+========================= */
+
+.details-area{
+    background:var(--beige);
+    max-width:none;
+}
+
+.details-container{
+    max-width:1350px;
+    margin:auto;
+}
+
+.detail-grid{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:18px;
+}
+
+.detail-card{
+    background:var(--cream);
+    padding:25px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 7px 20px rgba(70,45,30,.08);
+}
+
+.detail-icon{
+    font-size:32px;
+    margin-bottom:10px;
+}
+
+.detail-card h3{
+    color:var(--brown);
+    font-family:Georgia,serif;
+    margin-bottom:8px;
+}
+
+/* =========================
+   SHOP
+========================= */
+
+.shop-tools{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+    flex-wrap:wrap;
+    margin-bottom:35px;
+}
+
+.search-box{
+    width:min(450px,90vw);
+    padding:14px 20px;
+    border:1px solid #d4bdaa;
+    border-radius:30px;
+    outline:none;
+    background:white;
+}
+
+.category-select{
+    padding:13px 17px;
+    border:1px solid #d4bdaa;
+    border-radius:25px;
+    background:white;
+    color:var(--brown);
+}
+
+.products{
+    display:grid;
+    grid-template-columns:repeat(5,1fr);
+    gap:20px;
+}
+
+.product{
+    background:white;
+    border-radius:14px;
+    overflow:hidden;
+    box-shadow:0 8px 25px rgba(70,45,30,.09);
+    transition:.25s;
+}
+
+.product:hover{
+    transform:translateY(-5px);
+}
+
+.product-image{
+    width:100%;
+    height:290px;
+    object-fit:cover;
+    display:block;
+    background:#eee;
+}
+
+.product-info{
+    padding:16px;
+}
+
+.category{
+    display:inline-block;
+    background:#eee0d1;
+    color:#78543c;
+    padding:4px 9px;
+    border-radius:20px;
+    font-size:10px;
+    font-weight:bold;
+    margin-bottom:8px;
+}
+
+.product-name{
+    color:var(--brown);
+    font-family:Georgia,serif;
+    font-size:18px;
+}
+
+.price{
+    color:#996541;
+    font-size:18px;
+    font-weight:bold;
+    margin:6px 0;
+}
+
+.condition{
+    color:#76665b;
+    font-size:12px;
+    margin-bottom:12px;
+}
+
+.product-buttons{
+    display:flex;
+    gap:7px;
+}
+
+.product-buttons button{
+    flex:1;
+    padding:9px 5px;
+    border-radius:7px;
+    font-size:11px;
+    font-weight:bold;
+}
+
+.details-btn{
+    background:#fff8f1;
+    border:1px solid #bd9677;
+    color:var(--brown);
+}
+
+.add-btn{
+    background:var(--medium);
+    border:none;
+    color:white;
+}
+
+/* =========================
+   ABOUT US
+========================= */
+
+.about-section{
+    max-width:none;
+    background:var(--soft);
+}
+
+.about-container{
+    max-width:1400px;
+    margin:auto;
+}
+
+.about-grid{
+    display:grid;
+    grid-template-columns:1.2fr .8fr;
+    gap:45px;
+    align-items:center;
+}
+
+.about-image{
+    width:100%;
+    display:block;
+    border-radius:18px;
+    box-shadow:0 15px 35px rgba(60,40,25,.18);
+}
+
+.about-content{
+    background:var(--cream);
+    padding:40px;
+    border-radius:18px;
+    box-shadow:0 8px 25px rgba(60,40,25,.08);
+}
+
+.about-content h3{
+    font-family:Georgia,serif;
+    color:var(--brown);
+    font-size:34px;
+    margin-bottom:16px;
+}
+
+.about-content p{
+    line-height:1.8;
+    margin-bottom:14px;
+}
+
+.pills{
+    display:flex;
+    gap:8px;
+    flex-wrap:wrap;
+    margin:20px 0;
+}
+
+.pill{
+    background:#e8d5c3;
+    color:#65432e;
+    padding:7px 12px;
+    border-radius:20px;
+    font-size:11px;
+    font-weight:bold;
+}
+
+/* =========================
+   REVIEWS
+========================= */
+
+.reviews{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+}
+
+.review{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    box-shadow:0 8px 22px rgba(70,45,30,.08);
+}
+
+.stars{
+    color:#a66f48;
+    letter-spacing:3px;
+    margin-bottom:10px;
+}
+
+.review strong{
+    display:block;
+    color:var(--brown);
+    margin-top:13px;
+}
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact-section{
+    max-width:none;
+    background:var(--beige);
+}
+
+.contact-container{
+    max-width:1200px;
+    margin:auto;
+}
+
+.contact-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:25px;
+}
+
+.contact-card{
+    background:var(--cream);
+    border-radius:15px;
+    padding:30px;
+    box-shadow:0 8px 22px rgba(70,45,30,.08);
+}
+
+.contact-card h3{
+    font-family:Georgia,serif;
+    color:var(--brown);
+    font-size:27px;
+}
+
+.contact-card input,
+.contact-card textarea{
+    width:100%;
+    padding:12px;
+    margin:7px 0;
+    border:1px solid #d7c1ae;
+    border-radius:8px;
+    outline:none;
+}
+
+.contact-card textarea{
+    height:130px;
+    resize:none;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background:var(--brown);
+    color:white;
+    text-align:center;
+    padding:35px;
+}
+
+footer h3{
+    font-family:Georgia,serif;
+    font-size:24px;
+}
+
+/* =========================
+   MODALS
+========================= */
+
+.modal{
+    display:none;
+    position:fixed;
+    inset:0;
+    z-index:3000;
+    background:rgba(30,20,12,.67);
+    align-items:center;
+    justify-content:center;
+    padding:20px;
+}
+
+.modal-box{
+    width:min(620px,100%);
+    max-height:90vh;
+    overflow:auto;
+    background:var(--cream);
+    border-radius:18px;
+    padding:30px;
+    position:relative;
+}
+
+.close{
+    position:absolute;
+    top:8px;
+    right:17px;
+    font-size:32px;
+    color:var(--brown);
+    cursor:pointer;
+}
+
+.modal-title{
+    font-family:Georgia,serif;
+    color:var(--brown);
+    margin-bottom:20px;
+    font-size:30px;
+}
+
+/* =========================
+   FORMS
+========================= */
+
+.form label{
+    display:block;
+    font-size:13px;
+    font-weight:bold;
+    margin-top:10px;
+}
+
+.form input{
+    width:100%;
+    padding:12px;
+    border:1px solid #d6c0ad;
+    border-radius:8px;
+    margin-top:5px;
+}
+
+.form .main-btn{
+    width:100%;
+    margin-top:15px;
+}
+
+.switch{
+    text-align:center;
+    margin-top:15px;
+    font-size:14px;
+}
+
+.switch span{
+    color:#986643;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+/* =========================
+   CART
+========================= */
+
+.cart-row{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:13px 0;
+    border-bottom:1px solid #eadbd0;
+}
+
+.cart-row img{
+    width:65px;
+    height:70px;
+    object-fit:cover;
+    border-radius:8px;
+}
+
+.cart-info{
+    flex:1;
+}
+
+.quantity button{
+    width:25px;
+    height:25px;
+    border:none;
+    border-radius:50%;
+    background:#e8d5c3;
+    color:var(--brown);
+}
+
+.remove{
+    border:none;
+    background:#f0ded0;
+    padding:7px;
+    border-radius:7px;
+}
+
+.cart-total{
+    text-align:right;
+    color:var(--brown);
+    font-size:21px;
+    font-weight:bold;
+    margin:20px 0;
+}
+
+/* =========================
+   HISTORY
+========================= */
+
+.history-card{
+    background:#f2e3d4;
+    padding:15px;
+    border-radius:10px;
+    margin-bottom:10px;
+}
+
+/* =========================
+   PRODUCT DETAIL
+========================= */
+
+.detail-image{
+    width:100%;
+    height:350px;
+    object-fit:cover;
+    border-radius:12px;
+    margin-bottom:15px;
+}
+
+.empty{
+    text-align:center;
+    padding:25px;
+    color:#79695d;
+}
+
+/* =========================
+   TOAST
+========================= */
+
+#toast{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:var(--brown);
+    color:white;
+    padding:14px 20px;
+    border-radius:10px;
+    display:none;
+    z-index:5000;
+    box-shadow:0 8px 20px rgba(0,0,0,.2);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:1200px){
+
+    .products{
+        grid-template-columns:repeat(4,1fr);
+    }
+
+    .detail-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .nav-container{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+}
+
+@media(max-width:900px){
+
+    .products{
+        grid-template-columns:repeat(3,1fr);
+    }
+
+    .about-grid,
+    .contact-grid{
+        grid-template-columns:1fr;
+    }
+
+    .hero h1{
+        font-size:48px;
+    }
+
+}
+
+@media(max-width:650px){
+
+    .products{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+    .reviews{
+        grid-template-columns:1fr;
+    }
+
+    .detail-grid{
+        grid-template-columns:1fr;
+    }
+
+    .logo{
+        font-size:34px;
+    }
+
+    nav{
+        gap:10px;
+    }
+
+    nav a{
+        font-size:11px;
+    }
+
+    .hero{
+        min-height:480px;
+        padding:45px 7%;
+
+        background:
+        linear-gradient(
+            rgba(244,231,216,.88),
+            rgba(244,231,216,.88)
+        ),
+        url("https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?auto=format&fit=crop&w=1200&q=85");
+
+        background-size:cover;
+        background-position:center;
+    }
+
+    .hero h1{
+        font-size:40px;
+    }
+
+    .hero h1 span{
+        font-size:35px;
+    }
+
+}
+
+@media(max-width:450px){
+
+    .products{
+        grid-template-columns:1fr;
+    }
+
+    .product-image{
+        height:360px;
+    }
+
+    .hero h1{
+        font-size:35px;
+    }
+
+    .header-buttons{
+        width:100%;
+        justify-content:center;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- =========================
+     TOP BAR
+========================= -->
+
+<div class="topbar">
+♡ PRELOVED GOOD FINDS • GREAT PRICES • GIVE CLOTHES A SECOND LIFE ♡
+</div>
+
+
+<!-- =========================
+     HEADER
+========================= -->
+
+<header>
+
+<div class="nav-container">
+
+<div class="logo">
+quiekate
+<small>PRELOVED FASHION TOPS</small>
+</div>
+
+<nav>
+<a href="#home">HOME</a>
+<a href="#about">ABOUT US</a>
+<a href="#shop">SHOP</a>
+<a href="#reviews">REVIEWS</a>
+<a href="#contact">CONTACT US</a>
+</nav>
+
+<div class="header-buttons">
+
+<button class="header-btn" id="accountButton" onclick="accountButton()">
+LOGIN
+</button>
+
+<button class="header-btn" onclick="openCart()">
+🛒 <span id="cartCount">0</span>
+</button>
+
+<button class="header-btn" onclick="openHistory()">
+📦
+</button>
+
+</div>
+
+</div>
+
+</header>
+
+
+<!-- =========================
+     HOME
+========================= -->
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<div class="hero-small">
+THRIFTED • LOVED • RELOVED
+</div>
+
+<h1>
+Preloved tops,
+<br>
+<span>loved again ♡</span>
+</h1>
+
+<p>
+Discover affordable and stylish preloved tops that are ready for a new wardrobe.
+Every piece gets a second chance to be loved.
+</p>
+
+<button
+class="main-btn"
+onclick="document.getElementById('shop').scrollIntoView()"
+>
+SHOP THE COLLECTION
+</button>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     PRODUCT DETAILS
+     MOVED TO HOME
+========================= -->
+
+<section class="details-area">
+
+<div class="details-container">
+
+<h2 class="section-title">
+PRODUCT DETAILS
+</h2>
+
+<p class="section-subtitle">
+Everything you need to know before choosing your preloved find.
+</p>
+
+<div class="detail-grid">
+
+<div class="detail-card">
+
+<div class="detail-icon">👚</div>
+
+<h3>
+20+ Preloved Tops
+</h3>
+
+<p>
+Cute blouses, tees, crop tops, camis and more.
+</p>
+
+</div>
+
+
+<div class="detail-card">
+
+<div class="detail-icon">💸</div>
+
+<h3>
+Affordable Prices
+</h3>
+
+<p>
+Stylish fashion without spending too much.
+</p>
+
+</div>
+
+
+<div class="detail-card">
+
+<div class="detail-icon">📸</div>
+
+<h3>
+Product Photos
+</h3>
+
+<p>
+Browse photos and details before adding an item.
+</p>
+
+</div>
+
+
+<div class="detail-card">
+
+<div class="detail-icon">♡</div>
+
+<h3>
+Unique Finds
+</h3>
+
+<p>
+Preloved pieces may be limited and one-of-a-kind.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     SHOP
+========================= -->
+
+<section id="shop">
+
+<h2 class="section-title">
+OUR COLLECTION
+</h2>
+
+<p class="section-subtitle">
+20 cute, stylish and affordable preloved tops.
+</p>
+
+
+<div class="shop-tools">
+
+<input
+class="search-box"
+id="searchBox"
+placeholder="🔍 Search for a top..."
+oninput="displayProducts()"
+>
+
+<select
+class="category-select"
+id="categoryFilter"
+onchange="displayProducts()"
+>
+
+<option value="all">
+All Categories
+</option>
+
+<option value="Blouse">
+Blouses
+</option>
+
+<option value="T-Shirt">
+T-Shirts
+</option>
+
+<option value="Crop Top">
+Crop Tops
+</option>
+
+<option value="Cami">
+Camis
+</option>
+
+<option value="Knit">
+Knit Tops
+</option>
+
+<option value="Polo">
+Polos
+</option>
+
+</select>
+
+</div>
+
+
+<div class="products" id="productsContainer"></div>
+
+</section>
+
+
+<!-- =========================
+     ABOUT US
+========================= -->
+
+<section
+class="about-section"
+id="about"
+>
+
+<div class="about-container">
+
+<h2 class="section-title">
+ABOUT OUR SHOP
+</h2>
+
+<p class="section-subtitle">
+Give clothes a second life ♡
+</p>
+
+
+<div class="about-grid">
+
+
+<!-- YOUR EXACT UPLOADED IMAGE -->
+
+<img
+src="about-us-shop.png"
+alt="QUIEKATE Preloved Clothing Shop"
+class="about-image"
+>
+
+
+<div class="about-content">
+
+<h3>
+Welcome to QUIEKATE!
+</h3>
+
+<p>
+QUIEKATE is a small preloved fashion shop created for people who love cute, affordable and unique clothing.
+</p>
+
+<p>
+We carefully select preloved tops that are ready for their next owner. Instead of letting good clothes go to waste, we give them another chance to be loved.
+</p>
+
+<div class="pills">
+
+<span class="pill">
+AFFORDABLE
+</span>
+
+<span class="pill">
+STYLISH
+</span>
+
+<span class="pill">
+PRELOVED
+</span>
+
+<span class="pill">
+SUSTAINABLE
+</span>
+
+</div>
+
+<p>
+<strong>
+Good for you.
+Good for your wallet.
+Good for the planet. ♡
+</strong>
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     REVIEWS
+========================= -->
+
+<section id="reviews">
+
+<h2 class="section-title">
+CUSTOMER REVIEWS
+</h2>
+
+<p class="section-subtitle">
+What our customers say about QUIEKATE.
+</p>
+
+
+<div class="reviews">
+
+<div class="review">
+
+<div class="stars">
+★★★★★
+</div>
+
+<p>
+"The top was so cute and affordable! I love finding preloved clothes."
+</p>
+
+<strong>
+— Alyssa
+</strong>
+
+</div>
+
+
+<div class="review">
+
+<div class="stars">
+★★★★★
+</div>
+
+<p>
+"I found a beautiful top for my everyday outfit. Shopping was easy."
+</p>
+
+<strong>
+— Camille
+</strong>
+
+</div>
+
+
+<div class="review">
+
+<div class="stars">
+★★★★★
+</div>
+
+<p>
+"I love the idea of giving clothes another life. There are so many cute finds!"
+</p>
+
+<strong>
+— Bea
+</strong>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     CONTACT
+========================= -->
+
+<section
+class="contact-section"
+id="contact"
+>
+
+<div class="contact-container">
+
+<h2 class="section-title">
+CONTACT US
+</h2>
+
+<p class="section-subtitle">
+Have a question about an item? Send us a message.
+</p>
+
+
+<div class="contact-grid">
+
+
+<div class="contact-card">
+
+<h3>
+QUIEKATE ♡
+</h3>
+
+<br>
+
+<p>
+📧 quiekatepreloved@example.com
+</p>
+
+<p>
+📱 0912-345-6789
+</p>
+
+<p>
+📍 Philippines
+</p>
+
+<p>
+🕒 Monday–Saturday
+</p>
+
+<p>
+9:00 AM – 6:00 PM
+</p>
+
+</div>
+
+
+<div class="contact-card">
+
+<input
+id="contactName"
+placeholder="Your name"
+>
+
+<input
+id="contactEmail"
+type="email"
+placeholder="Your email"
+>
+
+<textarea
+id="contactMessage"
+placeholder="Your message"
+></textarea>
+
+<button
+class="main-btn"
+onclick="sendMessage()"
+>
+SEND MESSAGE
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- =========================
+     FOOTER
+========================= -->
+
+<footer>
+
+<h3>
+QUIEKATE PRELOVED FASHION TOPS
+</h3>
+
+<p>
+Affordable • Stylish • Preloved • Sustainable
+</p>
+
+<p style="margin-top:10px;">
+© 2026 QUIEKATE
+</p>
+
+</footer>
+
+
+<!-- =========================
+     LOGIN MODAL
+========================= -->
+
+<div
+class="modal"
+id="loginModal"
+>
+
+<div class="modal-box">
+
+<span
+class="close"
+onclick="closeModal('loginModal')"
+>
+×
+</span>
+
+<h2 class="modal-title">
+LOGIN
+</h2>
+
+
+<div class="form">
+
+<label>
+Email
+</label>
+
+<input
+id="loginEmail"
+type="email"
+placeholder="Enter your email"
+>
+
+
+<label>
+Password
+</label>
+
+<input
+id="loginPassword"
+type="password"
+placeholder="Enter your password"
+>
+
+
+<button
+class="main-btn"
+onclick="login()"
+>
+LOGIN
+</button>
+
+</div>
+
+
+<div class="switch">
+
+Don't have an account?
+
+<span onclick="showRegister()">
+Create Account
+</span>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- =========================
+     REGISTER MODAL
+========================= -->
+
+<div
+class="modal"
+id="registerModal"
+>
+
+<div class="modal-box">
+
+<span
+class="close"
+onclick="closeModal('registerModal')"
+>
+×
+</span>
+
+<h2 class="modal-title">
+CREATE ACCOUNT
+</h2>
+
+
+<div class="form">
+
+<label>
+Full Name
+</label>
+
+<input
+id="registerName"
+placeholder="Your name"
+>
+
+
+<label>
+Email
+</label>
+
+<input
+id="registerEmail"
+type="email"
+placeholder="Your email"
+>
+
+
+<label>
+Password
+</label>
+
+<input
+id="registerPassword"
+type="password"
+placeholder="At least 6 characters"
+>
+
+
+<button
+class="main-btn"
+onclick="register()"
+>
+CREATE ACCOUNT
+</button>
+
+</div>
+
+
+<div class="switch">
+
+Already have an account?
+
+<span onclick="showLogin()">
+Login
+</span>
+
+</div>
+
+</div>
+
+</div>
+
+
+<!-- =========================
+     CART MODAL
+========================= -->
+
+<div
+class="modal"
+id="cartModal"
+>
+
+<div class="modal-box">
+
+<span
+class="close"
+onclick="closeModal('cartModal')"
+>
+×
+</span>
+
+<h2 class="modal-title">
+MY CART 🛒
+</h2>
+
+<div id="cartItems"></div>
+
+<div class="cart-total">
+
+Total:
+₱<span id="cartTotal">0</span>
+
+</div>
+
+<button
+class="main-btn"
+style="width:100%;"
+onclick="checkout()"
+>
+CHECKOUT
+</button>
+
+<p
+style="
+text-align:center;
+font-size:12px;
+margin-top:10px;
+"
+>
+You must be logged in to purchase.
+</p>
+
+</div>
+
+</div>
+
+
+<!-- =========================
+     PURCHASE HISTORY
+========================= -->
+
+<div
+class="modal"
+id="historyModal"
+>
+
+<div class="modal-box">
+
+<span
+class="close"
+onclick="closeModal('historyModal')"
+>
+×
+</span>
+
+<h2 class="modal-title">
+PURCHASE HISTORY 📦
+</h2>
+
+<div id="historyContainer"></div>
+
+</div>
+
+</div>
+
+
+<!-- =========================
+     PRODUCT DETAILS MODAL
+========================= -->
+
+<div
+class="modal"
+id="productModal"
+>
+
+<div class="modal-box">
+
+<span
+class="close"
+onclick="closeModal('productModal')"
+>
+×
+</span>
+
+<img
+id="detailImage"
+class="detail-image"
+>
+
+<h2
+id="detailName"
+class="modal-title"
+>
+</h2>
+
+<p id="detailDescription"></p>
+
+<br>
+
+<p>
+<strong>
+Category:
+</strong>
+
+<span id="detailCategory"></span>
+
+</p>
+
+<p>
+<strong>
+Condition:
+</strong>
+
+<span id="detailCondition"></span>
+
+</p>
+
+<p
+class="price"
+style="font-size:23px;"
+>
+₱<span id="detailPrice"></span>
+</p>
+
+<button
+id="detailAddButton"
+class="main-btn"
+style="width:100%;"
+>
+ADD TO CART
+</button>
+
+</div>
+
+</div>
+
+
+<!-- =========================
+     TOAST
+========================= -->
+
+<div id="toast"></div>
+
+
+<script>
+
+/* =====================================
+   PRODUCT DATABASE
+===================================== */
+
+const products = [
+
+{
+name:"Cream Puff Sleeve Top",
+price:150,
+category:"Blouse",
+condition:"Very Good",
+description:"A cute cream-colored puff sleeve top that is easy to style.",
+image:"https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=700&q=85"
+},
+
+{
+name:"Brown Ribbed Top",
+price:140,
+category:"T-Shirt",
+condition:"Good",
+description:"Soft ribbed top in a warm brown shade.",
+image:"https://images.unsplash.com/photo-1485968579580-b6d095142e6e?auto=format&fit=crop&w=700&q=85"
+},
+
+{
+name:"Pink Ruched Top",
+price:160,
+category:"Crop Top",
+condition:"Very Good",
+description:"Cute ruched-front top for casual outfits.",
+image:"https://images.unsplash.com/photo-1506629905607-d9b1c9c6f7e1?auto=format&fit=crop&w=700&q=85"
+},
+
+{
+name:"Black Off Shoulder Top",
+price:170,
+category:"Blouse",
+condition:"Excellent",
+description:"Elegant black off-shoulder top.",
+image:"https://images.unsplash.com/photo-1539008835657-9e8e9680c956?auto=format&fit=crop&w=700&q=85"
+},
+
+{
+name:"Beige Button Knit Top",
+price:155,
+category:"Knit",
+condition:"Very Good",
+description:"Neutral button-front knit top.",
+image:"https://images.unsplash.com/photo-1591369822096-ffd140ec948f?auto=format&fit=crop&w=700&q=85"
+},
+
+{
+name:"White Basic Crop Top",
+price:130,
+category:"Crop Top",
+condition:"Good",
+description:"Simple white crop top that goes with almost anything.",
+image:"https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=85"
+},
+
+{
+name:"Classic Collared Polo",
+price:160,
+category:"Polo",
+condition:"Excellent",
+description:"Classic casual collared polo.",
+image:"https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=700&q=85"
+},
+
+{
+name:"Black Halter Top",
+price:145,
+category:"Crop Top",
+condition:"Very Good",
+description:"Trendy black halter-style top.",
+image:"https://images.unsplash.com/photo-1485230895905-ec40ba36b9bc?auto=format&fit=crop&w=700&q=85"
+},
+
+{
+name:"White Ruffle Cami",
+price:150,
+category:"Cami",
+condition:"Excellent",
+description:"Feminine cami with pretty ruffle detailing.",
+image:"https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=700&q=85"
+},
+
+{
+name:"Tie Front Beige Top",
+price:150,
+category:"Crop Top",
+condition:"Very Good",
+description:"Cute neutral tie-front top.",
+image:"https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=700&q=85"
+},
+
+{
+name:"Chocolate Wrap Top",
+price:160,
+category:"Blouse",
+condition:"Good",
+description:"Stylish wrap top in a chocolate brown color.",
+image:"https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=700&q=85"
+},
+
+{
+name:"Classic Striped Tee",
+price:130,
+category:"T-Shirt",
+condition:"Good",
+description:"Simple striped everyday tee.",
+image:"https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=85"
+},
+
+{
+name:"Gathered Brown Blouse",
+price:155,
+category:"Blouse",
+condition:"Very Good",
+description:"Warm brown gathered blouse.",
+image:"https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=85"
+},
+
+{
+name:"Floral Preloved Blouse",
+price:165,
+category:"Blouse",
+condition:"Excellent",
+description:"Pretty floral blouse with a feminine print.",
+image:"https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=700&q=85"
+},
+
+{
+name:"Cream V-Neck Top",
+price:130,
+category:"T-Shirt",
+condition:"Good",
+description:"Simple cream V-neck everyday top.",
+image:"https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=700&q=85"
+},
+
+{
+name:"Light Blue Long Sleeve",
+price:160,
+category:"Knit",
+condition:"Very Good",
+description:"Soft long-sleeve top in light blue.",
+image:"https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=700&q=85"
+},
+
+{
+name:"Black Lace Cami",
+price:150,
+category:"Cami",
+condition:"Excellent",
+description:"Cute black cami with delicate lace details.",
+image:"https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=700&q=85"
+},
+
+{
+name:"Relaxed Graphic Tee",
+price:140,
+category:"T-Shirt",
+condition:"Good",
+description:"Relaxed graphic-style tee for casual looks.",
+image:"https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=700&q=85"
+},
+
+{
+name:"Square Neck Brown Top",
+price:150,
+category:"Blouse",
+condition:"Very Good",
+description:"Flattering square-neck brown top.",
+image:"https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=700&q=85"
+},
+
+{
+name:"Preloved Plaid Top",
+price:150,
+category:"Blouse",
+condition:"Good",
+description:"Casual plaid-inspired top for everyday wear.",
+image:"https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=700&q=85"
+}
+
+];
+
+
+/* =====================================
+   ACCOUNT DATA
+===================================== */
+
+let users =
+JSON.parse(
+localStorage.getItem("quiekate_users")
+) || [];
+
+let currentUser =
+JSON.parse(
+localStorage.getItem("quiekate_currentUser")
+) || null;
+
+
+/* =====================================
+   CART DATA
+===================================== */
+
+let cart =
+JSON.parse(
+localStorage.getItem("quiekate_cart")
+) || [];
+
+
+/* =====================================
+   PURCHASE HISTORY
+===================================== */
+
+let purchaseHistory =
+JSON.parse(
+localStorage.getItem("quiekate_history")
+) || [];
+
+
+/* =====================================
+   DISPLAY PRODUCTS
+===================================== */
+
+function displayProducts(){
+
+const container =
+document.getElementById(
+"productsContainer"
+);
+
+const search =
+document
+.getElementById("searchBox")
+.value
+.toLowerCase();
+
+const category =
+document
+.getElementById("categoryFilter")
+.value;
+
+
+const filtered =
+products.filter(product => {
+
+const matchesSearch =
+product.name
+.toLowerCase()
+.includes(search);
+
+const matchesCategory =
+category === "all" ||
+product.category === category;
+
+return matchesSearch && matchesCategory;
+
+});
+
+
+container.innerHTML="";
+
+
+if(filtered.length===0){
+
+container.innerHTML=`
+<div class="empty" style="grid-column:1/-1;">
+No products found ♡
+</div>
+`;
+
+return;
+
+}
+
+
+filtered.forEach(product => {
+
+const index =
+products.indexOf(product);
+
+container.innerHTML += `
+
+<div class="product">
+
+<img
+class="product-image"
+src="${product.image}"
+alt="${product.name}"
+loading="lazy"
+onerror="imageFallback(this)"
+>
+
+<div class="product-info">
+
+<span class="category">
+${product.category}
+</span>
+
+<h3 class="product-name">
+${product.name}
+</h3>
+
+<div class="price">
+₱${product.price}
+</div>
+
+<div class="condition">
+Condition: ${product.condition}
+</div>
+
+<div class="product-buttons">
+
+<button
+class="details-btn"
+onclick="showProductDetails(${index})"
+>
+DETAILS
+</button>
+
+<button
+class="add-btn"
+onclick="addToCart(${index})"
+>
+ADD TO CART
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+`;
+
+});
+
+}
+
+
+/* =====================================
+   IMAGE FALLBACK
+===================================== */
+
+function imageFallback(image){
+
+image.onerror=null;
+
+image.src=
+"https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=85";
+
+}
+
+
+/* =====================================
+   PRODUCT DETAILS
+===================================== */
+
+function showProductDetails(index){
+
+const product =
+products[index];
+
+document
+.getElementById("detailImage")
+.src =
+product.image;
+
+document
+.getElementById("detailName")
+textContent =
+product.name;
+
+document
+.getElementById("detailDescription")
+textContent =
+product.description;
+
+document
+.getElementById("detailCategory")
+textContent =
+product.category;
+
+document
+.getElementById("detailCondition")
+textContent =
+product.condition;
+
+document
+.getElementById("detailPrice")
+textContent =
+product.price;
+
+
+document
+.getElementById("detailAddButton")
+.onclick =
+function(){
+
+addToCart(index);
+
+closeModal("productModal");
+
+};
+
+
+document
+.getElementById("productModal")
+.style.display="flex";
+
+}
+
+
+/* =====================================
+   ADD TO CART
+===================================== */
+
+function addToCart(index){
+
+const existing =
+cart.find(
+item => item.index === index
+);
+
+if(existing){
+
+existing.quantity++;
+
+}else{
+
+cart.push({
+
+index:index,
+
+quantity:1
+
+});
+
+}
+
+saveCart();
+
+showToast(
+products[index].name +
+" added to your cart ♡"
+);
+
+}
+
+
+/* =====================================
+   SAVE CART
+===================================== */
+
+function saveCart(){
+
+localStorage.setItem(
+"quiekate_cart",
+JSON.stringify(cart)
+);
+
+updateCartCount();
+
+}
+
+
+/* =====================================
+   CART COUNT
+===================================== */
+
+function updateCartCount(){
+
+const count =
+cart.reduce(
+(total,item) =>
+total + item.quantity,
+0
+);
+
+document
+.getElementById("cartCount")
+.textContent =
+count;
+
+}
+
+
+/* =====================================
+   OPEN CART
+===================================== */
+
+function openCart(){
+
+renderCart();
+
+document
+.getElementById("cartModal")
+.style.display="flex";
+
+}
+
+
+/* =====================================
+   RENDER CART
+===================================== */
+
+function renderCart(){
+
+const container =
+document.getElementById(
+"cartItems"
+);
+
+if(cart.length===0){
+
+container.innerHTML=`
+
+<div class="empty">
+Your cart is empty ♡
+</div>
+
+`;
+
+document
+.getElementById("cartTotal")
+.textContent="0";
+
+return;
+
+}
+
+
+let total=0;
+
+container.innerHTML="";
+
+
+cart.forEach(item => {
+
+const product =
+products[item.index];
+
+const itemTotal =
+product.price *
+item.quantity;
+
+total += itemTotal;
+
+
+container.innerHTML += `
+
+<div class="cart-row">
+
+<img
+src="${product.image}"
+alt="${product.name}"
+onerror="imageFallback(this)"
+>
+
+<div class="cart-info">
+
+<strong>
+${product.name}
+</strong>
+
+<br>
+
+₱${product.price}
+
+<br>
+
+<div class="quantity">
+
+<button
+onclick="changeQuantity(${item.index},-1)"
+>
+−
+</button>
+
+${item.quantity}
+
+<button
+onclick="changeQuantity(${item.index},1)"
+>
++
+</button>
+
+</div>
+
+</div>
+
+<button
+class="remove"
+onclick="removeFromCart(${item.index})"
+>
+🗑
+</button>
+
+</div>
+
+`;
+
+});
+
+
+document
+.getElementById("cartTotal")
+.textContent =
+total.toLocaleString();
+
+}
+
+
+/* =====================================
+   CHANGE QUANTITY
+===================================== */
+
+function changeQuantity(index,change){
+
+const item =
+cart.find(
+item => item.index === index
+);
+
+if(!item)return;
+
+item.quantity += change;
+
+if(item.quantity<=0){
+
+cart =
+cart.filter(
+item => item.index !== index
+);
+
+}
+
+saveCart();
+
+renderCart();
+
+}
+
+
+/* =====================================
+   REMOVE FROM CART
+===================================== */
+
+function removeFromCart(index){
+
+cart =
+cart.filter(
+item => item.index !== index
+);
+
+saveCart();
+
+renderCart();
+
+}
+
+
+/* =====================================
+   LOGIN / REGISTER
+===================================== */
+
+function accountButton(){
+
+if(currentUser){
+
+const logout =
+confirm(
+"Do you want to log out of your QUIEKATE account?"
+);
+
+if(logout){
+
+logoutUser();
+
+}
+
+}else{
+
+openLogin();
+
+}
+
+}
+
+
+function openLogin(){
+
+document
+.getElementById("loginModal")
+.style.display="flex";
+
+}
+
+
+function showRegister(){
+
+closeModal("loginModal");
+
+document
+.getElementById("registerModal")
+.style.display="flex";
+
+}
+
+
+function showLogin(){
+
+closeModal("registerModal");
+
+openLogin();
+
+}
+
+
+/* =====================================
+   REGISTER
+===================================== */
+
+function register(){
+
+const name =
+document
+.getElementById("registerName")
+.value
+.trim();
+
+const email =
+document
+.getElementById("registerEmail")
+.value
+.trim()
+.toLowerCase();
+
+const password =
+document
+.getElementById("registerPassword")
+.value;
+
+
+if(!name || !email || !password){
+
+alert(
+"Please complete all fields."
+);
+
+return;
+
+}
+
+
+if(password.length < 6){
+
+alert(
+"Password must be at least 6 characters."
+);
+
+return;
+
+}
+
+
+if(
+users.some(
+user => user.email === email
+)
+){
+
+alert(
+"An account with this email already exists."
+);
+
+return;
+
+}
+
+
+const newUser = {
+
+name:name,
+
+email:email,
+
+password:password
+
+};
+
+
+users.push(newUser);
+
+localStorage.setItem(
+"quiekate_users",
+JSON.stringify(users)
+);
+
+
+currentUser =
+newUser;
+
+localStorage.setItem(
+"quiekate_currentUser",
+JSON.stringify(currentUser)
+);
+
+
+closeModal("registerModal");
+
+updateAccountButton();
+
+showToast(
+"Account created successfully ♡"
+);
+
+}
+
+
+/* =====================================
+   LOGIN
+===================================== */
+
+function login(){
+
+const email =
+document
+.getElementById("loginEmail")
+.value
+.trim()
+.toLowerCase();
+
+const password =
+document
+.getElementById("loginPassword")
+.value;
+
+
+const user =
+users.find(
+user =>
+user.email === email &&
+user.password === password
+);
+
+
+if(!user){
+
+alert(
+"Incorrect email or password."
+);
+
+return;
+
+}
+
+
+currentUser =
+user;
+
+localStorage.setItem(
+"quiekate_currentUser",
+JSON.stringify(currentUser)
+);
+
+
+closeModal("loginModal");
+
+updateAccountButton();
+
+showToast(
+"Welcome back, " +
+currentUser.name +
+" ♡"
+);
+
+}
+
+
+/* =====================================
+   LOGOUT
+===================================== */
+
+function logoutUser(){
+
+currentUser=null;
+
+localStorage.removeItem(
+"quiekate_currentUser"
+);
+
+updateAccountButton();
+
+showToast(
+"You have logged out."
+);
+
+}
+
+
+/* =====================================
+   ACCOUNT BUTTON
+===================================== */
+
+function updateAccountButton(){
+
+const button =
+document.getElementById(
+"accountButton"
+);
+
+if(currentUser){
+
+button.textContent =
+"👤 " +
+currentUser.name;
+
+}else{
+
+button.textContent =
+"LOGIN";
+
+}
+
+}
+
+
+/* =====================================
+   CHECKOUT
+===================================== */
+
+function checkout(){
+
+if(cart.length===0){
+
+alert(
+"Your cart is empty."
+);
+
+return;
+
+}
+
+
+/*
+IMPORTANT:
+PURCHASE IS BLOCKED
+WHEN USER IS NOT LOGGED IN.
+*/
+
+if(!currentUser){
+
+closeModal("cartModal");
+
+alert(
+"Please log in or create an account before purchasing."
+);
+
+openLogin();
+
+return;
+
+}
+
+
+let total=0;
+
+let items=[];
+
+
+cart.forEach(item => {
+
+const product =
+products[item.index];
+
+total +=
+product.price *
+item.quantity;
+
+items.push({
+
+name:product.name,
+
+quantity:item.quantity,
+
+price:product.price
+
+});
+
+});
+
+
+const order={
+
+orderNumber:
+"QK-" +
+Date.now(),
+
+customer:
+currentUser.email,
+
+date:
+new Date().toLocaleString(),
+
+items:items,
+
+total:total
+
+};
+
+
+purchaseHistory.unshift(order);
+
+
+localStorage.setItem(
+"quiekate_history",
+JSON.stringify(
+purchaseHistory
+)
+);
+
+
+cart=[];
+
+saveCart();
+
+closeModal("cartModal");
+
+showToast(
+"Purchase successful! ♡"
+);
+
+setTimeout(
+openHistory,
+800
+);
+
+}
+
+
+/* =====================================
+   PURCHASE HISTORY
+===================================== */
+
+function openHistory(){
+
+if(!currentUser){
+
+alert(
+"Please log in to view your purchase history."
+);
+
+openLogin();
+
+return;
+
+}
+
+
+const container =
+document.getElementById(
+"historyContainer"
+);
+
+
+const myOrders =
+purchaseHistory.filter(
+order =>
+order.customer ===
+currentUser.email
+);
+
+
+if(myOrders.length===0){
+
+container.innerHTML=`
+
+<div class="empty">
+You have not purchased anything yet ♡
+</div>
+
+`;
+
+}else{
+
+container.innerHTML="";
+
+
+myOrders.forEach(order => {
+
+let itemText="";
+
+order.items.forEach(item => {
+
+itemText +=
+item.name +
+" × " +
+item.quantity +
+"<br>";
+
+});
+
+
+container.innerHTML += `
+
+<div class="history-card">
+
+<strong>
+Order ${order.orderNumber}
+</strong>
+
+<br>
+
+<small>
+${order.date}
+</small>
+
+<p style="margin-top:10px;">
+${itemText}
+</p>
+
+<strong>
+Total: ₱${order.total.toLocaleString()}
+</strong>
+
+</div>
+
+`;
+
+});
+
+}
+
+
+document
+.getElementById("historyModal")
+.style.display="flex";
+
+}
+
+
+/* =====================================
+   CONTACT FORM
+===================================== */
+
+function sendMessage(){
+
+const name =
+document
+.getElementById("contactName")
+.value
+.trim();
+
+const email =
+document
+.getElementById("contactEmail")
+.value
+.trim();
+
+const message =
+document
+.getElementById("contactMessage")
+.value
+.trim();
+
+
+if(!name || !email || !message){
+
+alert(
+"Please complete the contact form."
+);
+
+return;
+
+}
+
+
+document
+.getElementById("contactName")
+.value="";
+
+document
+.getElementById("contactEmail")
+.value="";
+
+document
+.getElementById("contactMessage")
+.value="";
+
+
+showToast(
+"Message sent! Thank you for contacting QUIEKATE ♡"
+);
+
+}
+
+
+/* =====================================
+   MODAL FUNCTIONS
+===================================== */
+
+function closeModal(id){
+
+document
+.getElementById(id)
+.style.display="none";
+
+}
+
+
+window.addEventListener(
+"click",
+function(event){
+
+document
+.querySelectorAll(".modal")
+.forEach(
+modal => {
+
+if(event.target === modal){
+
+modal.style.display="none";
+
+}
+
+});
+
+}
+);
+
+
+/* =====================================
+   TOAST
+===================================== */
+
+function showToast(message){
+
+const toast =
+document.getElementById("toast");
+
+toast.textContent =
+message;
+
+toast.style.display="block";
+
+
+setTimeout(
+function(){
+
+toast.style.display="none";
+
+},
+2500
+);
+
+}
+
+
+/* =====================================
+   START WEBSITE
+===================================== */
+
+displayProducts();
+
+updateCartCount();
+
+updateAccountButton();
+
+</script>
+
+</body>
+</html>
